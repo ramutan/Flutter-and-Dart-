@@ -70,3 +70,8 @@ class _CalculatorPageState extends State<CalculatorPage> {
     _fresh = true;
   }
 
+  // ---------- button handler ----------
+  void _onPress(String key) {
+    setState(() {
+      if (_display == 'Error' && key != 'C') _clear();
+
