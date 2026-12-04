@@ -132,3 +132,9 @@ class _CalculatorPageState extends State<CalculatorPage> {
       }
     });
   }
+
+  // ---------- UI ----------
+  Widget _button(String label) {
+    final isOp = ['÷', '×', '−', '+'].contains(label);
+    final isEquals = label == '=';
+    final isTop = ['C', '⌫', '%'].contains(label);
