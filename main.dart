@@ -104,3 +104,6 @@ class _CalculatorPageState extends State<CalculatorPage> {
           _display =
               _display.startsWith('-') ? _display.substring(1) : '-$_display';
         }
+      } else if (key == '%') {
+        _display = _format(_current() / 100);
+        _fresh = true;
