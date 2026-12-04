@@ -40,6 +40,13 @@ class _CalculatorPageState extends State<CalculatorPage> {
     if (v == v.truncateToDouble() && v.abs() < 1e15) {
       return v.toInt().toString();
     }
+    String s = v.toStringAsFixed(8);
+    s = s.replaceFirst(RegExp(r'0+$'), '');
+    s = s.replaceFirst(RegExp(r'\.$'), '');
+    return s;
+  }
+
+  double _current() => double.tryParse(_display) ?? 0;
   }
 }
 
