@@ -59,5 +59,14 @@ class _CalculatorPageState extends State<CalculatorPage> {
       case '÷':
         return b == 0 ? double.nan : a / b;
   }
-}
+  return b;
+ }
+
+ void _clear() {
+    _display = '0';
+    _history = '';
+    _acc = null;
+    _op = null;
+    _fresh = true;
+  }
 
