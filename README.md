@@ -47,3 +47,7 @@ Flutter-and-Dart-/
 - Visual Studio Code with the **Flutter** and **Dart** extensions
  
 Check your setup:
+
+```bash
+flutter doctor
+```
