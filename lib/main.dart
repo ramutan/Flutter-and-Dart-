@@ -11,17 +11,17 @@ class CalculatorApp extends StatelessWidget {
       title: 'Prince Ram Calculator',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        Brightness: Brightness.dark,
+        brightness: Brightness.dark,
         scaffoldBackgroundColor: Colors.black,
-        useMeterial3: true,
+        useMaterial3: true,
       ),
-      home: const CalculatorScreen(),
+      home: const CalculatorPage(),
     );
   }
 }
 
 class CalculatorPage extends StatefulWidget {
-  const CaculatorPage({super.key});
+  const CalculatorPage({super.key});
 
   @override
   State<CalculatorPage> createState() => _CalculatorPageState();
@@ -36,7 +36,7 @@ class _CalculatorPageState extends State<CalculatorPage> {
 
   // ---------- helpers ----------
   String _format(double v) {
-    if (v. isNan || v.isInfinite) return 'Error';
+    if (v.isNaN || v.isInfinite) return 'Error';
     if (v == v.truncateToDouble() && v.abs() < 1e15) {
       return v.toInt().toString();
     }
@@ -58,11 +58,11 @@ class _CalculatorPageState extends State<CalculatorPage> {
         return a * b;
       case '÷':
         return b == 0 ? double.nan : a / b;
+    }
+    return b;
   }
-  return b;
- }
 
- void _clear() {
+  void _clear() {
     _display = '0';
     _history = '';
     _acc = null;
@@ -117,7 +117,7 @@ class _CalculatorPageState extends State<CalculatorPage> {
           _op = null;
           _fresh = true;
         }
-       } else {
+      } else {
         // operators: + − × ÷
         if (_op != null && _acc != null && !_fresh) {
           final result = _compute(_acc!, _op!, _current());
