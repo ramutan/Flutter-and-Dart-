@@ -68,3 +68,5 @@ flutter devices
 # 4. Run
 flutter run
 ```
+
+To run on a specific device, add `-d`, for example `flutter run -d windows` or `flutter run -d chrome`.
