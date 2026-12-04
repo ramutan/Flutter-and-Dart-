@@ -37,3 +37,13 @@ Flutter-and-Dart-/
 ├── pubspec.yaml
 └── README.md
 ```
+
+## Getting Started
+ 
+### Prerequisites
+ 
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) installed and added to the system PATH
+- Android Studio (for the Android SDK and emulator)
+- Visual Studio Code with the **Flutter** and **Dart** extensions
+ 
+Check your setup:
