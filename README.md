@@ -9,3 +9,11 @@ A simple black and white calculator app built with Flutter and Dart, with the na
 ---
  
 ## Features
+
+- Addition, subtraction, multiplication and division (`+`, `−`, `×`, `÷`)
+- Percent (`%`) and sign toggle (`±`)
+- Decimal point support
+- Backspace (`⌫`) and clear (`C`)
+- Shows the previous operation above the result
+- "Error" message on division by zero
+- Black and white theme with circular buttons
