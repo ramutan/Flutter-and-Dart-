@@ -17,3 +17,11 @@ A simple black and white calculator app built with Flutter and Dart, with the na
 - Shows the previous operation above the result
 - "Error" message on division by zero
 - Black and white theme with circular buttons
+
+## Tech Stack
+ 
+| Tool | Version |
+|---|---|
+| Flutter | 3.50.1 (stable) |
+| Dart | 3.14.0 |
+| Editor | Visual Studio Code |
