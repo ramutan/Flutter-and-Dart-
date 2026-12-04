@@ -99,3 +99,8 @@ class _CalculatorPageState extends State<CalculatorPage> {
           _display = '0';
           _fresh = true;
         }
+        } else if (key == '±') {
+        if (_display != '0') {
+          _display =
+              _display.startsWith('-') ? _display.substring(1) : '-$_display';
+              }
