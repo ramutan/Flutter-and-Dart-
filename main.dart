@@ -138,3 +138,14 @@ class _CalculatorPageState extends State<CalculatorPage> {
     final isOp = ['÷', '×', '−', '+'].contains(label);
     final isEquals = label == '=';
     final isTop = ['C', '⌫', '%'].contains(label);
+
+    Color bg = Colors.black;
+    Color fg = Colors.white;
+    if (isEquals) {
+      bg = Colors.white;
+      fg = Colors.black;
+    } else if (isOp) {
+      bg = const Color(0xFF2A2A2A);
+    } else if (isTop) {
+      bg = const Color(0xFF1A1A1A);
+    }
