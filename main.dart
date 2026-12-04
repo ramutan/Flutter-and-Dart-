@@ -33,5 +33,10 @@ class _CalculatorPageState extends State<CalculatorPage> {
   double? _acc;
   String? _op;
   bool _fresh = true;
+
+  // ---------- helpers ----------
+  String _format(double v) {
+    if (v. isNan || v.isInfinite) return 'Error';
+  }
 }
 
