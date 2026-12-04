@@ -1,3 +1,8 @@
 import 'package:flutter/material.dart';
 
-void main() => runapp(const CalculatorApp());
+void main() => runApp(const CalculatorApp());
+
+class CalculatorApp extends StatelessWidget {
+  const CalculatorApp({super.key});
+
+  
