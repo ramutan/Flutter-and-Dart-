@@ -239,3 +239,13 @@ class _CalculatorPageState extends State<CalculatorPage> {
                   ),
                 ),
               ),
+              const Divider(color: Colors.white, thickness: 1.5),
+              const SizedBox(height: 8),
+              for (final row in rows) Row(children: row.map(_button).toList()),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
