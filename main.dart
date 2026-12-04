@@ -189,3 +189,20 @@ class _CalculatorPageState extends State<CalculatorPage> {
       ['1', '2', '3', '+'],
       ['±', '0', '.', '='],
     ];
+
+    return Scaffold(
+      body: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            children: [
+              const SizedBox(height: 8),
+              const Text(
+                'Prince Ram',
+                style: TextStyle(
+                  fontSize: 26,
+                  fontWeight: FontWeight.bold,
+                  letterSpacing: 3,
+                  color: Colors.white,
+                ),
+              ),
