@@ -160,3 +160,22 @@ class _CalculatorPageState extends State<CalculatorPage> {
             shape: const CircleBorder(
               side: BorderSide(color: Colors.white, width: 1.5),
             ),
+            child: InkWell(
+              customBorder: const CircleBorder(),
+              onTap: () => _onPress(label),
+              child: Center(
+                child: Text(
+                  label,
+                  style: TextStyle(
+                    fontSize: 28,
+                    fontWeight: FontWeight.w500,
+                    color: fg,
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
