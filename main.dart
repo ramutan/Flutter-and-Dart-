@@ -89,3 +89,13 @@ class _CalculatorPageState extends State<CalculatorPage> {
         } else if (!_display.contains('.')) {
           _display += '.';
         }
+        } else if (key == 'C') {
+        _clear();
+      } else if (key == '⌫') {
+        if (!_fresh && _display.length > 1) {
+          _display = _display.substring(0, _display.length - 1);
+          if (_display == '-') _display = '0';
+        } else {
+          _display = '0';
+          _fresh = true;
+        }
