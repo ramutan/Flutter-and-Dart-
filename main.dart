@@ -27,3 +27,11 @@ class CalculatorPage extends StatefulWidget {
   State<CalculatorPage> createState() => _CalculatorPageState();
 }
 
+class _CalculatorPageState extends State<CalculatorPage> {
+  String _display = '0';
+  String _history = '';
+  double? _acc;
+  String? _op;
+  bool _fresh = true;
+}
+
