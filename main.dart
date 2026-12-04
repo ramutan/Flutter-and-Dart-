@@ -117,3 +117,18 @@ class _CalculatorPageState extends State<CalculatorPage> {
           _op = null;
           _fresh = true;
         }
+       } else {
+        // operators: + − × ÷
+        if (_op != null && _acc != null && !_fresh) {
+          final result = _compute(_acc!, _op!, _current());
+          _acc = result;
+          _display = _format(result);
+        } else {
+          _acc = _current();
+        }
+        _op = key;
+        _fresh = true;
+        _history = '${_format(_acc ?? 0)} $_op';
+      }
+    });
+  }
