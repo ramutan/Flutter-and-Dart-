@@ -37,6 +37,9 @@ class _CalculatorPageState extends State<CalculatorPage> {
   // ---------- helpers ----------
   String _format(double v) {
     if (v. isNan || v.isInfinite) return 'Error';
+    if (v == v.truncateToDouble() && v.abs() < 1e15) {
+      return v.toInt().toString();
+    }
   }
 }
 
