@@ -206,3 +206,20 @@ class _CalculatorPageState extends State<CalculatorPage> {
                   color: Colors.white,
                 ),
               ),
+              const Text(
+                'Calculator',
+                style: TextStyle(fontSize: 14, color: Colors.white54),
+              ),
+              Expanded(
+                child: Container(
+                  alignment: Alignment.bottomRight,
+                  padding: const EdgeInsets.symmetric(vertical: 16),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.end,
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      Text(
+                        _history,
+                        style: const TextStyle(
+                            fontSize: 20, color: Colors.white54),
+                      ),
