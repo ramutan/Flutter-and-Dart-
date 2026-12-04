@@ -22,4 +22,8 @@ class CalculatorApp extends StatelessWidget {
 
 class CalculatorPage extends StatefulWidget {
   const CaculatorPage({super.key});
+
+  @override
+  State<CalculatorPage> createState() => _CalculatorPageState();
 }
+
