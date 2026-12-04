@@ -107,3 +107,13 @@ class _CalculatorPageState extends State<CalculatorPage> {
       } else if (key == '%') {
         _display = _format(_current() / 100);
         _fresh = true;
+      } else if (key == '=') {
+        if (_op != null && _acc != null) {
+          final b = _current();
+          final result = _compute(_acc!, _op!, b);
+          _history = '${_format(_acc!)} $_op ${_format(b)} =';
+          _display = _format(result);
+          _acc = null;
+          _op = null;
+          _fresh = true;
+        }
