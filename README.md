@@ -70,3 +70,13 @@ flutter run
 ```
 
 To run on a specific device, add `-d`, for example `flutter run -d windows` or `flutter run -d chrome`.
+
+## Part I: Flutter Installation Checklist
+ 
+- [x] Install the Flutter SDK, Android Studio and Visual Studio Code
+- [x] Add the Flutter SDK to the system environment variables (PATH)
+- [x] Install the Flutter and Dart extensions
+- [x] Set up an Android emulator or a physical device with USB debugging
+- [x] Run `flutter doctor` to find missing dependencies
+- [x] Accept Android licenses with `flutter doctor --android-licenses`
+- [x] Create and run a sample Flutter application
