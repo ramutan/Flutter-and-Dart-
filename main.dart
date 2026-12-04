@@ -14,6 +14,12 @@ class CalculatorApp extends StatelessWidget {
         Brightness: Brightness.dark,
         scaffoldBackgroundColor: Colors.black,
         useMeterial3: true,
-      )
-    )
+      ),
+      home: const CalculatorScreen(),
+    );
   }
+}
+
+class CalculatorPage extends StatefulWidget {
+  const CaculatorPage({super.key});
+}
