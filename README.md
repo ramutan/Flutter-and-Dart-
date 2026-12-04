@@ -51,3 +51,20 @@ Check your setup:
 ```bash
 flutter doctor
 ```
+
+### Run the app
+ 
+```bash
+# 1. Clone the repository
+git clone <your-repository-link>
+cd Flutter-and-Dart-
+ 
+# 2. Get the dependencies
+flutter pub get
+ 
+# 3. Check for connected devices or emulators
+flutter devices
+ 
+# 4. Run
+flutter run
+```
