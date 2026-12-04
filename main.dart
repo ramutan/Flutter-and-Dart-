@@ -149,3 +149,14 @@ class _CalculatorPageState extends State<CalculatorPage> {
     } else if (isTop) {
       bg = const Color(0xFF1A1A1A);
     }
+
+    return Expanded(
+      child: Padding(
+        padding: const EdgeInsets.all(5),
+        child: AspectRatio(
+          aspectRatio: 1,
+          child: Material(
+            color: bg,
+            shape: const CircleBorder(
+              side: BorderSide(color: Colors.white, width: 1.5),
+            ),
