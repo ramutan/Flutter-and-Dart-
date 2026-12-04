@@ -80,3 +80,7 @@ To run on a specific device, add `-d`, for example `flutter run -d windows` or `
 - [x] Run `flutter doctor` to find missing dependencies
 - [x] Accept Android licenses with `flutter doctor --android-licenses`
 - [x] Create and run a sample Flutter application
+
+## Part II: Basic Code
+ 
+A calculator program written in Flutter, pushed to this repository.
