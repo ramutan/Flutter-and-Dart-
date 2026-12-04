@@ -82,14 +82,14 @@ class _CalculatorPageState extends State<CalculatorPage> {
         } else {
           _display = _display == '0' ? key : _display + key;
         }
-       } else if (key == '.') {
+      } else if (key == '.') {
         if (_fresh) {
           _display = '0.';
           _fresh = false;
         } else if (!_display.contains('.')) {
           _display += '.';
         }
-        } else if (key == 'C') {
+      } else if (key == 'C') {
         _clear();
       } else if (key == '⌫') {
         if (!_fresh && _display.length > 1) {
@@ -99,8 +99,8 @@ class _CalculatorPageState extends State<CalculatorPage> {
           _display = '0';
           _fresh = true;
         }
-        } else if (key == '±') {
+      } else if (key == '±') {
         if (_display != '0') {
           _display =
               _display.startsWith('-') ? _display.substring(1) : '-$_display';
-              }
+        }
