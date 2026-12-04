@@ -179,3 +179,13 @@ class _CalculatorPageState extends State<CalculatorPage> {
       ),
     );
   }
+
+  @override
+  Widget build(BuildContext context) {
+    const rows = [
+      ['C', '⌫', '%', '÷'],
+      ['7', '8', '9', '×'],
+      ['4', '5', '6', '−'],
+      ['1', '2', '3', '+'],
+      ['±', '0', '.', '='],
+    ];
