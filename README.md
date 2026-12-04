@@ -25,3 +25,15 @@ A simple black and white calculator app built with Flutter and Dart, with the na
 | Flutter | 3.50.1 (stable) |
 | Dart | 3.14.0 |
 | Editor | Visual Studio Code |
+
+## Project Structure
+ 
+```
+Flutter-and-Dart-/
+├── lib/
+│   └── main.dart      # Calculator app (all code)
+├── android/ ios/ web/ windows/ linux/ macos/
+├── test/
+├── pubspec.yaml
+└── README.md
+```
