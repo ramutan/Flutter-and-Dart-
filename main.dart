@@ -10,5 +10,10 @@ class CalculatorApp extends StatelessWidget {
     return MaterialApp(
       title: 'Prince Ram Calculator',
       debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        Brightness: Brightness.dark,
+        scaffoldBackgroundColor: Colors.black,
+        useMeterial3: true,
+      )
     )
   }
