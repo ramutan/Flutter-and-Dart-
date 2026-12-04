@@ -223,3 +223,19 @@ class _CalculatorPageState extends State<CalculatorPage> {
                         style: const TextStyle(
                             fontSize: 20, color: Colors.white54),
                       ),
+                      const SizedBox(height: 8),
+                      FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          _display,
+                          style: const TextStyle(
+                            fontSize: 72,
+                            fontWeight: FontWeight.w300,
+                            color: Colors.white,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
