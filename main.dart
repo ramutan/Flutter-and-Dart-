@@ -75,3 +75,10 @@ class _CalculatorPageState extends State<CalculatorPage> {
     setState(() {
       if (_display == 'Error' && key != 'C') _clear();
 
+      if (RegExp(r'^[0-9]$').hasMatch(key)) {
+        if (_fresh) {
+          _display = key;
+          _fresh = false;
+        } else {
+          _display = _display == '0' ? key : _display + key;
+        }
