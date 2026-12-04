@@ -47,6 +47,17 @@ class _CalculatorPageState extends State<CalculatorPage> {
   }
 
   double _current() => double.tryParse(_display) ?? 0;
+
+  double _compute(double a, String op, double b) {
+    switch (op) {
+      case '+':
+        return a + b;
+      case '−':
+        return a - b;
+      case '×':
+        return a * b;
+      case '÷':
+        return b == 0 ? double.nan : a / b;
   }
 }
 
