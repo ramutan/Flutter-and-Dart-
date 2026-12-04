@@ -84,3 +84,7 @@ To run on a specific device, add `-d`, for example `flutter run -d windows` or `
 ## Part II: Basic Code
  
 A calculator program written in Flutter, pushed to this repository.
+
+## How it works
+ 
+The calculator keeps track of the number on the display, the first operand, the chosen operator and whether the next digit starts a new number. Pressing an operator stores the current value; pressing `=` computes the result and shows the full operation in the history line above it.
