@@ -82,3 +82,10 @@ class _CalculatorPageState extends State<CalculatorPage> {
         } else {
           _display = _display == '0' ? key : _display + key;
         }
+       } else if (key == '.') {
+        if (_fresh) {
+          _display = '0.';
+          _fresh = false;
+        } else if (!_display.contains('.')) {
+          _display += '.';
+        }
